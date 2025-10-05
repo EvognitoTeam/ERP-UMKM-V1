@@ -1,0 +1,12 @@
+{
+  "LandingPage": {
+    "heroTitle": "Satu Aplikasi untuk Semua Kebutuhan Bisnis Anda",
+    "heroSubtitle": "Dari CRM hingga Inventaris, semua yang Anda butuhkan dalam satu platform modern dan terjangkau.",
+    "getStarted": "Mulai Sekarang - Gratis"
+  },
+  "Navbar": {
+    "users": "Pengguna",
+    "products": "Produk",
+    "sales": "Penjualan"
+  }
+}

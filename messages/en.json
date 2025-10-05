@@ -1,0 +1,12 @@
+{
+  "LandingPage": {
+    "heroTitle": "One App for All Your Business Needs",
+    "heroSubtitle": "From CRM to Inventory, everything you need in one modern and affordable platform.",
+    "getStarted": "Get Started - It's Free"
+  },
+  "Navbar": {
+    "users": "Users",
+    "products": "Products",
+    "sales": "Sales"
+  }
+}

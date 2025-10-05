@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15
+    container_name: erp-db-v1
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: erp_umkm_v1
+    volumes:
+      - postgres_data_v1:/var/lib/postgresql/data
+
+volumes:
+  postgres_data_v1:
